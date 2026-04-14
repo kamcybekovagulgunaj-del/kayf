@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisan Exchange | Discover Unique Creations</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffefec",
+                    "on-tertiary": "#fff1df",
+                    "on-tertiary-fixed": "#372400",
+                    "surface-tint": "#9c3f00",
+                    "tertiary-container": "#fbb423",
+                    "inverse-surface": "#1c0900",
+                    "surface-container-high": "#ffdcc6",
+                    "surface-container-highest": "#ffd4b9",
+                    "primary-fixed-dim": "#f66700",
+                    "error-container": "#f95630",
+                    "surface": "#fff4ef",
+                    "outline": "#9e6b47",
+                    "background": "#fff4ef",
+                    "on-primary-fixed-variant": "#4f1c00",
+                    "secondary-dim": "#0046bb",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#4a2506",
+                    "tertiary-dim": "#6b4900",
+                    "on-secondary-container": "#003ea9",
+                    "on-secondary": "#f1f2ff",
+                    "outline-variant": "#dba078",
+                    "primary-container": "#ff7a2f",
+                    "primary-fixed": "#ff7a2f",
+                    "on-surface-variant": "#7f512e",
+                    "error-dim": "#b92902",
+                    "inverse-primary": "#fe6b00",
+                    "tertiary-fixed-dim": "#eba60f",
+                    "tertiary-fixed": "#fbb423",
+                    "secondary-fixed": "#c4d0ff",
+                    "on-tertiary-container": "#523700",
+                    "on-surface": "#4a2506",
+                    "error": "#b02500",
+                    "primary": "#9c3f00",
+                    "on-error-container": "#520c00",
+                    "on-secondary-fixed": "#002d80",
+                    "inverse-on-surface": "#c99169",
+                    "on-primary-container": "#401500",
+                    "surface-dim": "#ffc9a6",
+                    "surface-container-low": "#ffede4",
+                    "on-primary": "#fff0ea",
+                    "secondary-container": "#c4d0ff",
+                    "secondary-fixed-dim": "#b0c2ff",
+                    "tertiary": "#7a5400",
+                    "on-secondary-fixed-variant": "#0047bd",
+                    "primary-dim": "#893600",
+                    "on-primary-fixed": "#000000",
+                    "secondary": "#0050d4",
+                    "surface-container": "#ffe3d2",
+                    "on-tertiary-fixed-variant": "#5e4000",
+                    "surface-variant": "#ffd4b9",
+                    "surface-bright": "#fff4ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #fff4ef;
+            color: #4a2506;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .editorial-grid-item:nth-child(3n) {
+            grid-column: span 2;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface mb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-orange-50/80 dark:bg-stone-950/80 backdrop-blur-xl flex items-center justify-between px-6 py-4 w-full tonal-shift bg-orange-100/50 dark:bg-stone-900/50">
+<div class="flex items-center gap-4">
+<button class="text-orange-900 dark:text-orange-200 hover:bg-orange-200/40 dark:hover:bg-stone-800/50 transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-bold text-orange-900 dark:text-orange-100 italic">Artisan Exchange</span>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-orange-900 dark:text-orange-100 font-bold font-plus-jakarta text-lg tracking-tight" href="#">Home</a>
+<a class="text-orange-800/60 dark:text-stone-400 font-plus-jakarta text-lg font-semibold tracking-tight hover:bg-orange-200/40 transition-colors px-3 py-1 rounded-lg" href="#">Explore</a>
+<a class="text-orange-800/60 dark:text-stone-400 font-plus-jakarta text-lg font-semibold tracking-tight hover:bg-orange-200/40 transition-colors px-3 py-1 rounded-lg" href="#">Sell</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="text-orange-900 dark:text-orange-200 hover:bg-orange-200/40 dark:hover:bg-stone-800/50 transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto space-y-12">
+<!-- Search Bar Section -->
+<section class="relative">
+<div class="bg-surface-container-low rounded-3xl p-6 md:p-10">
+<h1 class="text-display-md text-4xl md:text-6xl font-extrabold tracking-tight mb-8 max-w-2xl">
+                    Discover the <span class="text-primary italic">Soul</span> of Craftsmanship.
+                </h1>
+<div class="relative group">
+<div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-lowest border-none py-6 pl-16 pr-8 rounded-2xl text-lg focus:ring-2 focus:ring-primary/20 placeholder:text-outline-variant transition-all shadow-sm" placeholder="Search for unique fashion, home decor, or tech..." type="text"/>
+</div>
+</div>
+</section>
+<!-- Featured Categories (Editorial Asymmetry) -->
+<section>
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="font-label text-xs uppercase tracking-widest text-primary font-bold">Curated Styles</span>
+<h2 class="text-3xl font-bold mt-1">Featured Categories</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 group" href="#">
+                    View all <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Category 1 -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container-low aspect-[4/5] flex items-end p-8">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="high-fashion model wearing artisanal textured linen clothing in a minimalist sunlit studio with earthy tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-fjegGByB9dRSH4aTxuWWZPTXznNorDF3VZlsjaPlQSKmVKyQXMSxhkyYkqcwdaa7qqL_6EtL89USoQfxU4tO8xVJrrjvaVeWm5ONtG2gIHDVEcoler2dcmd2eAkZYz9jeAq6jII8TpsA2jg-Nl0mu3I4BtWVvw8vHA13osqpxiir19VxWqt8x8lt8Z6ZTn6yofy69GQY9XF2Oe9JQigR0WpEQSI4a0yo5v62nvXpYHcqIIySQ8vH5wr1KNugb_0azndNKJ2bQtM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-white text-3xl font-bold mb-2">Fashion</h3>
+<p class="text-white/80 font-medium">Bespoke apparel &amp; accessories</p>
+</div>
+</div>
+<!-- Category 2 (Offset) -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container-low aspect-[4/5] flex items-end p-8 md:translate-y-12">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="handcrafted ceramic vases and minimalist wooden furniture in a bright Scandinavian interior with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvA2uORED4MbUfxCr5eAP7XohaTzoLmXQ0Q1_1C7OCHFplk8_7yIsUnymcSHby2gwxhROXkwFOqwUV1NIOp0o-37wNN6jh5QkD8XzjClvbmIhzUuMZwpdbYHSpocWj2RBfrJacuqKQMuwSmJdy618_r3QPNvYcMtabd_j30hLle0Z8aeUh6b9ywOI_ocCdPGuTMfP06yFwWZdACzrx9ZxuAiTpPUC27ADDyphEWvDZol29t7ZzH4R4pcCZoKxB92NFYeLD-B2dz0g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-white text-3xl font-bold mb-2">Home</h3>
+<p class="text-white/80 font-medium">Elevated living spaces</p>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="group relative overflow-hidden rounded-3xl bg-surface-container-low aspect-[4/5] flex items-end p-8">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="retro-styled mechanical keyboard and high-end wooden headphones on a dark desk with moody warm accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-4DUPP-esUSL__57yRKMu9CttTr-S3tatFMtbGRhdqIHYK5kpPTsjGDmqnT-vX1W6sNu4SUs-fnF-MmtMbpla8EU1IGm0FaS8LIoue3vDN6dm1LsRN0SQKW7q7l7FUlicf1A1W9d75Yaw9ZDAK1dovQFM8EpuusSPBKu8DoLRuV3WSCG3NNqQrCGBovCZKum5_SlCHVbo6mnDOwXwWmZNUFNtOH5goqnC2GHPaIlGK8sBQ1mzvbG5l7jiEFWrIr5xsMLOgmQcGio"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h3 class="text-white text-3xl font-bold mb-2">Tech</h3>
+<p class="text-white/80 font-medium">Modern tools, artisanal finish</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Items (Broken Grid) -->
+<section class="pt-16">
+<div class="mb-12">
+<span class="font-label text-xs uppercase tracking-widest text-secondary font-bold">What's Hot</span>
+<h2 class="text-4xl font-extrabold mt-1">Trending Creations</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-y-16">
+<!-- Product Card 1 -->
+<div class="flex flex-col gap-4 group">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="premium leather handcrafted tote bag with intricate stitching details on a clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7L3zPBC7alb7f9ULrNLijgFgRCrizCw1owYpnydmA2eng7tKK8p65k1TZONfa6BScGRCQbu9J6LRHohN6Lfk49npzbVGET0XfLfP5c5xjse1ZP0mLcoYP3AoW3bizUjO7svf6YTfe5tIokP_NL1yovk8XfKEJbUBosGcf_hq_Ko60dy4OMEVNmJb_j4SFZF2A7H4V5SwZghKZXb07MBEodKAM3o_nsKyxf6n9jp_1F9mOTlYYideqQq2nyzeUfIqw54H3RhTZRn8"/>
+<button class="absolute top-4 right-4 bg-white/90 backdrop-blur p-2 rounded-full shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<h4 class="font-bold text-lg">Heirloom Leather Tote</h4>
+<div class="flex items-center gap-2">
+<span class="text-primary font-extrabold text-xl">$285.00</span>
+<div class="flex items-center text-tertiary-container text-sm">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-bold ml-1">4.9</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="flex flex-col gap-4 group">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="luxury minimalist wrist watch with brown leather strap and white dial on a gray stone surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfHHbACvLWDso4qIJQdVvvpSvbzHx8T9OLuXNMfddsaGk0HYP0DS03Xb1Ut3W65wBxgO1cAkquR72Msp0FJUpumW7OdJ1IQC_XkWR-Dni9VTf5wIbxYdxgK5rpzSmEoid1itnbrPSXm9X15ajFkpZ3_8_7EICkeAFZuuRE55dje8OzMwDgfR87bEjSmoeY-_OrwyiBEvOsAphoa_zGm18DoF8kVbBL6Hw6tDqKwnWn_NyFiwo99H680Oh8yi17wyhNskomV8SrplY"/>
+<button class="absolute top-4 right-4 bg-white/90 backdrop-blur p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-outline" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="space-y-1">
+<h4 class="font-bold text-lg">Nomad Chronograph</h4>
+<div class="flex items-center gap-2">
+<span class="text-primary font-extrabold text-xl">$1,450.00</span>
+<div class="flex items-center text-tertiary-container text-sm">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-bold ml-1">5.0</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Card 3 (Bigger - Community Offset Pattern) -->
+<div class="md:col-span-2 flex flex-col gap-4 group">
+<div class="aspect-video rounded-2xl overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="modern kitchen scene with designer copper cookware and wooden accents in warm afternoon sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB85UMSbV01keNm9uvofUIkpnZG7b_TK6DiL_CCg0UW3s_3CMuSFdnQEVDpMnkAFC3HMXFTDsLVq-i9713deRC-aQLhFSh9k99c78EFyve6kUBb0Jb1xP2TbxonKlFgC2oB7F0Nf3ltroX2Kek0Sv05TVDDRprZF4FF4qBrXvLH1_LgGtu8E4c6gfUPqE4Urfx41ksjZ4kTzP9xlogxWE7bd5WFRGgeUqU5wbWHZM_tq4LIa1Go2t59oZS3gqSyQrDZyGQ8RcXkEs"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Editor's Pick</div>
+</div>
+<div class="space-y-1">
+<h4 class="font-bold text-2xl">The Artisan Kitchen Set</h4>
+<div class="flex items-center gap-4">
+<span class="text-primary font-extrabold text-2xl">$599.00</span>
+<div class="flex items-center text-tertiary-container">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-bold ml-1">4.8 (124 reviews)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="flex flex-col gap-4 group">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="unique abstract wall art painting with rich textures and warm ochre and blue palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH9crzMtnuc3r4RnVvVX22-GM0k86RxokwYSHNbot4I-8uY7nTV3mfT5K4zkLhqAy8uwAVvq7cnmpmtoe248kYRGYO2_LF0AZva5ShRr4CoZ1MKMJy3yVBDlXlJyp5SWLftZCxCWfjxCS_hUVt2NikmazzxZjynlJ2lcFR0vJ-1c7VjcgaCzwh3cCqarXMw96OZIxx4U22owAuQ0L1rD4JDtug7OEtpq7mFX8G57EtZFJCs7uVRC9eGH3BhrOr0mb6hhQZH6hhkC0"/>
+</div>
+<div class="space-y-1">
+<h4 class="font-bold text-lg">Original Abstract 'Dusk'</h4>
+<div class="flex items-center gap-2">
+<span class="text-primary font-extrabold text-xl">$1,200.00</span>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="flex flex-col gap-4 group">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden bg-surface-container-low relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="artisanal leather shoes handcrafted with classic detailing on a wooden background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACm1FyFJnikgeZjIxLqg1UMyk-OUsNeWIHYYFHNWWRAiCT-prwtrRCOj2uaMujYrq67kEenFIkCIIixaUJ2-S9LdaucwnYYobcTMI7UalQ4mrwGeazZRaOtRIG07ceBlTc7X7zRMyQ8aP4S_ytADJyKwAQYN9eGD6VkBIH8AgF-9ALd1laO0Z7GKDm-_7O3lIXyLsgnssrmH98ttkmTnmvwd-zsTU8Ocn6a_pX3AHaOpvgq4dtQHole4e__y6EQMN88sWxNIQRpkw"/>
+</div>
+<div class="space-y-1">
+<h4 class="font-bold text-lg">Cordovan Derby Shoes</h4>
+<div class="flex items-center gap-2">
+<span class="text-primary font-extrabold text-xl">$420.00</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Seller CTA (The Glass & Gradient Rule) -->
+<section class="py-12">
+<div class="relative rounded-[2rem] overflow-hidden bg-gradient-to-br from-primary to-primary-container p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 text-on-primary">
+<div class="md:w-1/2 space-y-6">
+<h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Turn Your Passion into a Global Legacy.</h2>
+<p class="text-lg opacity-90 leading-relaxed">Join a community of thousands of independent creators. Get the tools, exposure, and support you need to build your brand.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-surface-container-lowest text-primary px-8 py-4 rounded-full font-bold text-lg shadow-xl active:scale-95 transition-transform">Start Selling Now</button>
+<button class="border-2 border-white/30 hover:border-white px-8 py-4 rounded-full font-bold text-lg transition-colors">How it works</button>
+</div>
+</div>
+<div class="md:w-1/2 relative">
+<div class="grid grid-cols-2 gap-4">
+<img class="rounded-2xl shadow-2xl translate-y-8" data-alt="close up of an artisan woodworker meticulously carving a detailed piece in a sunlit workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJA8EnxT5J2MLq9DtHrVHgdsPvo78b8shjDql-a4aCUZcxdWfsysN5-pOmszs5yykL80A2JUuxiveZ04zfgSRhtDuG3bAglCPRUOvZtH3d5lUr27ah87k_kCF5Pn2hIUdzQnOFaqvr9G1rNppos_j2ZXh0Jf4E_TGx9DWvhdNKeUqr3hr4YVAni3FVqj-rAJ4Zu80ZPdc6MTFlXDajfWQgCv2UU24zgLNgr-3UQluI6JV34PcBNo5fArQiPldkl0J_WAQQ5YHv_Bs"/>
+<img class="rounded-2xl shadow-2xl -translate-y-4" data-alt="modern ceramics studio with shelves of finished white pottery in a bright minimal room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYbCa0mlLWGSFIJoiMZAfzSDQGJ6XHcq65qFdu8LvijRSRqvNhIYa_saUedUyJXM0FmA6EYb2VhlPA9ETwLYfiZlf-D3ajhag6f7IliJ_PL9Z7lOsKtX4DnF6MARs5SbfbdfWTUvBr6lan8OIg6KFDqkI1J_8eUysmuVt4mClko-Q8CdgrW73fzABvPqJkDLcpaI3BkEYSarlbA8Xuc2ALuMMmhTKDJDNwlz5nZT6Fe9k4u08LuVMb5O__mwt8yOsUSE0Fez8G32I"/>
+</div>
+</div>
+</div>
+</section>
+<!-- New For You (Horizontal Scroll Layout) -->
+<section class="pb-12">
+<div class="mb-8">
+<h2 class="text-3xl font-bold">New For You</h2>
+<p class="text-on-surface-variant font-medium">Personalized recommendations based on your style.</p>
+</div>
+<div class="flex overflow-x-auto pb-8 gap-6 no-scrollbar">
+<!-- Item 1 -->
+<div class="flex-shrink-0 w-72 bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="close up of handcrafted copper earrings with complex woven patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmJcTtPhLUaXjbYDauQg5pLRF9_Q_R1pQoI-iylAcjfF0QJRXp4_e_ApjHZOZRDUiOvROYCHNnl-7ZKsqpfzkfJjD8PEXbjyNLxPhEPkDLl5blM8ydKVva8wFDMRnOxK-I1vnRH5eBigB6NST0Hi5lhqo02idfr5wsXlid1A_B0XUUXV6_UZVdsiBREf8L6gzPwRlAdSVdsq653spX_J3KwIng7ano7KJ_xG4MqpthWJlBD3cFeBRgX757mmkQCpUsyGN2pkRPsEI"/>
+</div>
+<div class="p-5">
+<h4 class="font-bold truncate">Hand-Woven Copper Hoops</h4>
+<p class="text-primary font-bold mt-1">$45.00</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex-shrink-0 w-72 bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="organic cotton hand-dyed scarf with soft indigo blue marble texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs3CAOfLd-ZqOZfk9uMd1RZrReRW6Kse9ESguXtQY6xOqWoNRv1gRCSWGjzQu6cWVX8CdclfE4M7s77m3D31EOhaPjaKHKybTEn7Qv0A7Eo1jS7W-DvESAGYYHHQ-5IwkIzV_sKPMT-_28OoI8UorTduwvhGSA8KQD7BlwUK3lv8HSXRxUPFmtoerG690i9aA969VCgQdJJZILSbOT_DygzbKbsl5mtn9urgCyFTZ-rsTwdntm1rDQyI-YDMqJoKEPrugrfU_nx9k"/>
+</div>
+<div class="p-5">
+<h4 class="font-bold truncate">Indigo Shibori Scarf</h4>
+<p class="text-primary font-bold mt-1">$85.00</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex-shrink-0 w-72 bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="minimalist concrete desk organizer set on a wooden office desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5uGVWyyoKnfRBHYMsSZu-lu67-PMNO5bSjQQfpjXMNITT0-xLyVU6ZdWjua_JBv7BmeJsHri09DS8UiRLhoul9NWjfDXJTLt-mCOgqnus58rWI9DfgOe5lE1kAZTMxnvMPb0ln_FC9zx260yt3jYGwl-cu1VFif8_uj_f4GXHIFVKDphiIEGeOJR4eIu5aMUH8jqjUiqNf_tS2jEpR4kWFzVLz2sF2GaxEeitzuFC6QIqLF5UgFsIjLXdHSrdiw5h_6AycLq4qY0"/>
+</div>
+<div class="p-5">
+<h4 class="font-bold truncate">Architectural Desk Set</h4>
+<p class="text-primary font-bold mt-1">$120.00</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex-shrink-0 w-72 bg-surface-container-low rounded-3xl overflow-hidden group">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="luxurious hand-poured soy candle in a ceramic jar with botanicals on top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSD2UeyUxW9npj4LZWBmdJqFT0fHT_fVuIM9Y7jD6duCGk1mqnKaXootGSywqJwHe9XlEA7PvFFuU8_JZENfZy3aTEKpUVFks-WDIDmoy6KAJ77DNU_J39THfMi0bPSARCh6yT7EdumoVMt7RNuqnuvT8Jn4FPkfC1tC34scKaeUSWyWDyA5QlLvxlGHMyncQzid2wO2_KJSUpv62MB5rnbYTH_NmEckcS3RU_Y4xyIYBjODuZ5vh1P-82H6HNiJBo3fM-jARdUgE"/>
+</div>
+<div class="p-5">
+<h4 class="font-bold truncate">Sandalwood Botanical Candle</h4>
+<p class="text-primary font-bold mt-1">$38.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-orange-50/80 dark:bg-stone-950/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-10px_30px_rgba(74,37,6,0.05)] md:hidden">
+<a class="flex flex-col items-center justify-center bg-orange-600 dark:bg-orange-700 text-white rounded-2xl px-5 py-2 scale-110 shadow-lg shadow-orange-900/20 active:scale-90 duration-300 ease-out transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-manrope text-[10px] font-bold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-orange-900/50 dark:text-stone-500 px-4 py-2 hover:text-orange-700 active:scale-90 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-manrope text-[10px] font-bold uppercase tracking-widest mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-orange-900/50 dark:text-stone-500 px-4 py-2 hover:text-orange-700 active:scale-90 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-manrope text-[10px] font-bold uppercase tracking-widest mt-1">Sell</span>
+</a>
+<a class="flex flex-col items-center justify-center text-orange-900/50 dark:text-stone-500 px-4 py-2 hover:text-orange-700 active:scale-90 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button (Supressed on details/settings as per logic, shown here for Home) -->
+<button class="fixed bottom-28 right-6 bg-primary text-on-primary w-16 h-16 rounded-full flex items-center justify-center shadow-2xl active:scale-95 transition-transform md:hidden">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</body></html>
